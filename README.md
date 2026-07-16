@@ -1,6 +1,6 @@
 # City Builder Simulator
 
-A 2D city-building game written in C++ using [SFML](https://www.sfml-dev.org/) for graphics, input, and audio.
+A 2D city-building game written in C++ using [SFML](https://www.sfml-dev.org/) for graphics, input, and window handling.
 
 ## Features
 
@@ -8,7 +8,7 @@ A 2D city-building game written in C++ using [SFML](https://www.sfml-dev.org/) f
 - Player-driven building placement system
 - Main menu screen
 - Resource management
-- Custom sprites, fonts, and sound effects
+- Custom sprites and fonts
 
 ## Project Structure
 
