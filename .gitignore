@@ -1,0 +1,25 @@
+# Visual Studio local cache/database
+.vs/
+
+# Build output
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.idb
+*.iobj
+*.ipdb
+
+# Visual Studio user-specific files
+*.vcxproj.user
+*.sln.docstates
+*.suo
+
+# Third-party dependencies (re-download)
+dependencies/
